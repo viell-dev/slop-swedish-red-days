@@ -6,6 +6,9 @@
   existing clones with
   `git remote set-url origin https://github.com/viell-dev/slop-swedish-red-days.git`. The live
   Worker URL and calendar event UIDs are unchanged.
+- Updates the development toolchain (Wrangler 4.171, Vitest 4.1.12, ESLint 10.15,
+  typescript-eslint 8.73) to clear security advisories in development dependencies. The deployed
+  Worker code is unchanged.
 
 ## 1.0.0
 
