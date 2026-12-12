@@ -1,0 +1,10 @@
+version: 2
+updates:
+  # Security updates only: a limit of 0 disables version-update pull requests
+  # while security updates still use this entry's labels.
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 0
+    labels: ["Type: Maintenance"]

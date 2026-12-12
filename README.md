@@ -155,6 +155,18 @@ Once deployed, use the Worker URL as a calendar subscription in your calendar ap
 The calendar refreshes based on each client's polling interval (typically every few hours to once a
 day).
 
+## Reporting Problems
+
+Report wrong or missing holidays, calendar-client problems, and other bugs in [GitHub
+issues](https://github.com/viell-dev/slop-swedish-red-days/issues). Include the subscription URL
+with its query parameters and the calendar app you use.
+
+## Maintenance
+
+AI agents write and maintain this project, and no person reviews the code. Changes are accepted on
+the lint, typecheck, and test checks that CI runs on every pull request; a weekly smoke check
+verifies the live endpoint.
+
 ## License
 
 This project is licensed under GPLv3 only. See [`COPYING.md`](COPYING.md).
