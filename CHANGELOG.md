@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- Moved the repository to `viell-dev/slop-swedish-red-days`. GitHub redirects the old URLs; update
+  existing clones with
+  `git remote set-url origin https://github.com/viell-dev/slop-swedish-red-days.git`. The live
+  Worker URL and calendar event UIDs are unchanged.
+
 ## 1.0.0
 
 - Applies the historically correct holiday rules per year: Whit Monday (Annandag pingst) through

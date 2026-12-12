@@ -7,11 +7,11 @@
   "license": "GPL-3.0-only",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/viell-dev/swedish-red-days.git"
+    "url": "git+https://github.com/viell-dev/slop-swedish-red-days.git"
   },
-  "homepage": "https://github.com/viell-dev/swedish-red-days",
+  "homepage": "https://github.com/viell-dev/slop-swedish-red-days",
   "bugs": {
-    "url": "https://github.com/viell-dev/swedish-red-days/issues"
+    "url": "https://github.com/viell-dev/slop-swedish-red-days/issues"
   },
   "keywords": [
     "calendar",
